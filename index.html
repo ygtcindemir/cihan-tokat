@@ -22,7 +22,7 @@ canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block;outli
 <canvas id="unity-canvas" tabindex="-1"></canvas>
 <div id="yukle"><h1>Osmanlı<br>Tokadı</h1><div id="yol"><i></i></div><p id="ileti"></p></div>
 <div id="pay"></div>
-<script src="Build/820cfb5ef3286edf479c1e35120be4bc.loader.js"></script>
+<script src="Build/1b93cd2ac4c1ce0ccd4d4c4e282c7502.loader.js"></script>
 <script>
 (function(){
   var $=function(s){return document.querySelector(s)},cv=$('#unity-canvas'),oran=Math.min(window.devicePixelRatio||1,2);
@@ -36,7 +36,7 @@ canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block;outli
   if(!d){ileti('Bu tarayıcı oyunu açamıyor. Safari ya da Chrome\'un güncel sürümüyle dene.');return}
   if(!d.getExtension('WEBGL_compressed_texture_astc'))console.info('ASTC desteklenmiyor; dokular açılmış olarak yüklenecek');
   var u=d.getExtension('WEBGL_lose_context');if(u)u.loseContext();
-  createUnityInstance(cv,{dataUrl:'Build/58affc15a41f0e91d779df36f5821f19.data.unityweb',frameworkUrl:'Build/93bf8c1cdde2e2b28e88b71c6d8b2b3a.framework.js.unityweb',codeUrl:'Build/fb9ab98784edde2ad97578ebf40eed40.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:"Mini",productName:"Osmanli Tokadi",productVersion:'1.0',devicePixelRatio:oran,matchWebGLToCanvasSize:true,showBanner:function(m,t){if(t==='error'){console.error(m);ileti('Oyun açılamadı. Sayfayı yenileyip yeniden dene.')}else console.warn(m)}},
+  createUnityInstance(cv,{dataUrl:'Build/5f738efe7469b05352759bb9681322e2.data.unityweb',frameworkUrl:'Build/93bf8c1cdde2e2b28e88b71c6d8b2b3a.framework.js.unityweb',codeUrl:'Build/44a57e594ca3cfaccf83575dce903e19.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:"Mini",productName:"Osmanli Tokadi",productVersion:'1.0',devicePixelRatio:oran,matchWebGLToCanvasSize:true,showBanner:function(m,t){if(t==='error'){console.error(m);ileti('Oyun açılamadı. Sayfayı yenileyip yeniden dene.')}else console.warn(m)}},
     function(p){$('#yol i').style.width=Math.round(p*100)+'%'})
   .then(function(o){window.OYUN=o;var y=$('#yukle');y.style.opacity=0;setTimeout(function(){y.style.display='none'},400)})
   .catch(function(e){console.error(e);ileti('Oyun açılamadı. Bağlantını denetleyip sayfayı yenile.')});
